@@ -1,1 +1,1 @@
-common hooter
+common footer
